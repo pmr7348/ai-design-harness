@@ -1,0 +1,14 @@
+{ "baseUrl": "http://localhost:47931", "screen": "schedule", "outDir": "examples/quick-schedule/_workspace/outputs/schedule",
+  "widths": [360, 390, 1440], "timeout": 8000,
+  "shots": [
+    { "name": "default", "path": "/", "wait": 800 },
+    { "name": "viewport-top", "path": "/", "widths": [390], "fullPage": false, "wait": 800 },
+    { "name": "viewport-bottom", "path": "/", "widths": [390], "fullPage": false, "scrollY": 99999, "wait": 800 },
+    { "name": "cta-hover", "path": "/", "widths": [1440], "actions": [{ "hover": "[data-qa=cta]" }], "clip": "[data-qa=cta]" },
+    { "name": "cta-focus", "path": "/", "widths": [1440], "actions": [{ "focus": "[data-qa=cta]" }], "clip": ".cta-bar" },
+    { "name": "tile-hover", "path": "/", "widths": [1440], "actions": [{ "hover": "[data-qa=tile]" }], "clip": ".tiles" },
+    { "name": "chip-focus", "path": "/", "widths": [1440], "actions": [{ "focus": "[data-qa=chip-selected]" }], "clip": ".chips" },
+    { "name": "project-typed", "path": "/", "widths": [390], "actions": [{ "fill": ["[data-qa=project]", "주간 동기화"] }], "clip": ".field--project" },
+    { "name": "toggle-motion", "path": "/", "widths": [390], "actions": [{ "click": "[data-qa=toggle-on]" }], "clip": ".toggles", "frames": [0, 100, 300] },
+    { "name": "reduced", "path": "/", "widths": [390], "reducedMotion": true }
+  ] }
